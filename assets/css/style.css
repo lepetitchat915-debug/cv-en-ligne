@@ -261,3 +261,40 @@ img {
     margin: 0 0.75rem 0 0.125rem;
     background-color: var(--couleur-principale);
 }
+
+/* ---------- Profil : 1re ligne indentée, texte justifié ---------- */
+.profil {
+    text-align: justify;
+    text-indent: 1.5rem;
+}
+
+/* ---------- Formations, stages, expériences ---------- */
+.parcours {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.parcours__item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-left: 0 solid var(--couleur-principale);
+}
+
+.parcours__titre {
+    font-family: var(--police-titres);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.parcours__lieu {
+    font-size: 0.75rem;
+    font-style: italic;
+}
+
+.parcours__date {
+    color: var(--couleur-principale);
+    text-align: right;
+}

@@ -99,3 +99,81 @@ img {
     margin: 0 auto;
     background-color: var(--couleur-blanc);
 }
+
+/* =========================================================
+   EN-TÊTE
+   ========================================================= */
+.entete {
+    display: flex;
+    min-height: 240px;
+    background-color: var(--couleur-principale);
+    color: var(--couleur-blanc);
+}
+
+.entete__photo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+}
+
+/* Photo arrondie avec une bordure tout autour */
+.entete__photo img {
+    width: 150px;
+    height: 150px;
+    border: 5px solid var(--couleur-blanc);
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.entete__infos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+    padding: 30px 0 18px;
+}
+
+.entete__nom {
+    font-family: var(--police-titres);
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.entete__poste {
+    font-family: var(--police-titres);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-top: 3px;
+}
+
+/* Coordonnées : 2 colonnes */
+.contact {
+    display: flex;
+    gap: 48px;
+    margin-top: 26px;
+    font-style: normal;
+}
+
+.contact__colonne li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.contact__colonne a {
+    display: flex;
+    align-items: center;
+}
+
+.contact__colonne a:hover {
+    text-decoration: underline;
+}
+
+.contact__icone {
+    width: 1rem;
+    height: 1rem;
+    margin-right: 10px;
+}

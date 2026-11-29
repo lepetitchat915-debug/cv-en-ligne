@@ -117,6 +117,13 @@ img {
     width: 30%;
 }
 
+/* Effet n°2 : le pointeur indique que l'on peut zoomer */
+.entete__photo a {
+    display: block;
+    border-radius: 50%;
+    cursor: zoom-in;
+}
+
 /* Photo arrondie avec une bordure tout autour */
 .entete__photo img {
     width: 150px;
@@ -282,6 +289,13 @@ img {
     border-left: 0 solid var(--couleur-principale);
 }
 
+/* Effet n°1 : trait vertical à gauche + changement de fond au survol */
+.parcours__item:hover {
+    padding: 10px;
+    border-left-width: 5px;
+    background-color: var(--couleur-separateur);
+}
+
 .parcours__titre {
     font-family: var(--police-titres);
     font-size: 1rem;
@@ -314,6 +328,16 @@ img {
 .reseaux {
     display: flex;
     gap: 23px;
+}
+
+/* Effet n°3 : opacité légèrement réduite au survol */
+.reseaux a {
+    display: block;
+    transition: opacity 0.2s;
+}
+
+.reseaux a:hover {
+    opacity: 0.7;
 }
 
 .reseaux__icone {
